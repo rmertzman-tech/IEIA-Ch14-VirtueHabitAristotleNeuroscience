@@ -1,1 +1,1847 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="shortcut icon" href="./favicon.ico"/><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/><meta http-equiv="Pragma" content="no-cache"/><meta http-equiv="Expires" content="0"/><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"/><meta name="theme-color" content="#000000"/><title>Office Scripts</title><script>var url=window.location.href,isLocal=0===url.indexOf("https://localhost:3003/");window.OsfOptOut=isLocal,window.useAssociatedActionsOnly=!0</script><style>*,::after,::before{padding:0;margin:0;-webkit-box-sizing:inherit;box-sizing:inherit}html{font-size:62.5%}body{font-family:"Segoe UI Web (Arabic)","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",sans-serif!important;color:#323b3a;font-size:14px;-webkit-box-sizing:border-box;box-sizing:border-box;overscroll-behavior-y:none;background-color:#fff;overflow:hidden}#loadingWrapper{background:#f5f5f5;width:100%;height:100%;position:absolute}#loading{position:absolute;z-index:2000000;color:#212121;background:#f5f5f5;height:100%;width:100%;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}#loading>img{height:120px;margin-bottom:15px}#loading>h1{color:#666;margin-top:10px;margin-bottom:10px;margin-left:8px}#loading>h2{color:#999;max-width:250px;text-align:center}#loading>a{color:#999!important;margin-top:10px}@media only screen and (max-width:500px){#loading>pre{padding:0 30px}}#loading>.loading-indicator{-webkit-box-sizing:border-box;box-sizing:border-box;text-align:center;border:2px solid #9fcdb3;border-top:2px solid #217346;border-radius:50%;width:30px;height:30px;animation:loading-animation 1s linear infinite}@-webkit-keyframes loading-animation{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@keyframes loading-animation{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}#errorRoot{height:100%;width:100%;display:block;padding:0 1.6rem 1.6rem;background:#f5f5f5;height:100vh;min-height:100vh;width:100%;display:flex;flex-direction:column}#errorRoot label{display:block;padding-top:5px;padding-bottom:5px}#errorRoot #errorHeader{font-size:15px;font-weight:600}#errorRoot #errorDescription{font-size:12px}#errorRoot #errorFooter{font-size:12px}#errorRoot .endJustifiedFlexWrapper{width:100%;display:flex;justify-content:flex-end}#errorRoot button{background-color:#217346;color:#fff;font-size:12px;font-weight:600;min-width:80px;height:2.6rem;border-color:transparent;outline:transparent;border-width:1px;border-radius:2px;margin-top:2.4rem}#errorRoot button:hover{background-color:#0f522d}#errorRoot button:active{background-color:#084121}#errorRoot pre{font-size:100%;color:#999;margin-top:10px;max-height:50%;max-width:100%;padding:0 80px;word-break:break-all;white-space:pre-wrap;overflow-y:auto}</style><meta name="Content-Security-Policy" content="default-src 'none' ; script-src 'self' 'unsafe-inline' https://alcdn.msauth.net https://appsforoffice.microsoft.com ; img-src 'self' data: ; style-src 'unsafe-inline' ; font-src 'self' data: https://res-1.cdn.office.net https://spoprod-a.akamaihd.net ; frame-src 'self' *.test.arbitraryrunner.com *.runtime.arbitraryrunner.com *.officescripts.microsoftusercontent.com *.gcc.officescripts.microsoftusercontent.com https://telemetryservice.firstpartyapps.oaspapps.com https://login.microsoftonline.com https://microsoft-onmicrosoft-com.access.mcas.ms ; connect-src 'self' https://api.test.arbitraryrunner.com https://api.runtime.arbitraryrunner.com https://api.officescripts.microsoftusercontent.com https://api.gcc.officescripts.microsoftusercontent.com https://login.microsoftonline.com https://browser.events.data.microsoft.com https://graph.microsoft.com https://*.powerautomate.com https://*.events.data.microsoft.com https://*.api.flow.microsoft.com https://res.cdn.office.net https://login.live.com https://*.access.mcas.ms https://*.access.mcas-gov.ms https://eu-mobile.events.data.microsoft.com https://microsoft-my.sharepoint-df.com ; require-trusted-types-for 'script' ; trusted-types script-url#webpack officejs officejs-domparser officejs-url ;"><script>(()=>{"use strict";var e={},a={};function t(r){var c=a[r];if(void 0!==c)return c.exports;var f=a[r]={id:r,loaded:!1,exports:{}};return e[r].call(f.exports,f,f.exports,t),f.loaded=!0,f.exports}t.m=e,t.amdO={},(()=>{var e=[];t.O=(a,r,c,f)=>{if(!r){var o=1/0;for(i=0;i<e.length;i++){r=e[i][0],c=e[i][1],f=e[i][2];for(var d=!0,n=0;n<r.length;n++)(!1&f||o>=f)&&Object.keys(t.O).every((e=>t.O[e](r[n])))?r.splice(n--,1):(d=!1,f<o&&(o=f));if(d){e.splice(i--,1);var b=c();void 0!==b&&(a=b)}}return a}f=f||0;for(var i=e.length;i>0&&e[i-1][2]>f;i--)e[i]=e[i-1];e[i]=[r,c,f]}})(),t.n=e=>{var a=e&&e.__esModule?()=>e.default:()=>e;return t.d(a,{a:a}),a},(()=>{var e,a=Object.getPrototypeOf?e=>Object.getPrototypeOf(e):e=>e.__proto__;t.t=function(r,c){if(1&c&&(r=this(r)),8&c)return r;if("object"==typeof r&&r){if(4&c&&r.__esModule)return r;if(16&c&&"function"==typeof r.then)return r}var f=Object.create(null);t.r(f);var o={};e=e||[null,a({}),a([]),a(a)];for(var d=2&c&&r;"object"==typeof d&&!~e.indexOf(d);d=a(d))Object.getOwnPropertyNames(d).forEach((e=>o[e]=()=>r[e]));return o.default=()=>r,t.d(f,o),f}})(),t.d=(e,a)=>{for(var r in a)t.o(a,r)&&!t.o(e,r)&&Object.defineProperty(e,r,{enumerable:!0,get:a[r]})},t.f={},t.e=e=>Promise.all(Object.keys(t.f).reduce(((a,r)=>(t.f[r](e,a),a)),[])),t.u=e=>8227===e?"8227.2685c23d.js":9342===e?"9342.96f561fc.js":1773===e?"1773.b3f83937.js":3677===e?"3677.773da6b5.js":5183===e?"5183.286cdd2d.js":({932:"run-from-button",1715:"LocalStorageConsent",2178:"notfound",3275:"LocalStorageWorkbook",3293:"LocalStorageUsers",4261:"office.script.sync",4835:"office.script.synchronous.intellisense.types",5225:"LocalStorageVersion",5560:"LocalStorageAdmin",6008:"editor",7504:"office.script.synchronous.library",7537:"office.script.synchronous.intellisense.synchronous.preview",7594:"about",8456:"office.script.synchronous.intellisense.batch",8773:"power-automate",8943:"office.script.synchronous.intellisense.synchronous",9777:"recorder"}[e]||e)+"."+{50:"81bcfa68",54:"521f77d4",362:"911f4102",402:"b5aa3350",559:"ed33d5cb",564:"82b4bc74",572:"81b12834",632:"23fb020f",658:"7c9b90a8",672:"1f01c427",738:"e1d1b77b",787:"4d656b86",865:"7f015726",932:"11bb811f",962:"519af2f7",968:"72801b8d",974:"380e6dfc",976:"7afb2f9d",1042:"1eaf8078",1072:"e11df580",1106:"1cb898df",1128:"68d940ac",1244:"78d6f28d",1250:"78124570",1299:"7643e421",1354:"817abaa1",1374:"4b32fb42",1444:"d2df1f22",1468:"a0e19e50",1514:"03d179ad",1551:"304309d5",1634:"49d1a06f",1674:"d0808f02",1715:"a5540e66",1717:"dcfa50f7",1770:"98549e90",1790:"29f1e6ac",1859:"ec0ad7a1",1994:"fba1019d",2156:"ad9a65d1",2178:"aaad3989",2200:"c2c829be",2210:"6d74fbd2",2326:"9cc3b739",2338:"b0be70f1",2362:"dcd3bcf0",2442:"cdd85337",2481:"9e2fdb58",2573:"f914161e",2653:"feaeff71",2674:"81ec70db",2870:"d2be7913",3039:"e106e3b8",3040:"b5aa3efd",3126:"8edae53d",3164:"69d671e1",3201:"3dc1325e",3205:"6635bcc4",3275:"a6e7bf8f",3282:"177de2a6",3293:"ac939ba3",3329:"cca779ce",3420:"2dd4a226",3430:"c8382908",3763:"a73d61e5",3892:"89021d6d",4058:"c450e201",4063:"324934b7",4094:"776a3f68",4128:"4b681774",4170:"b44717c5",4183:"277cb7e6",4210:"41f27a4a",4240:"2c8417de",4261:"b8dd2068",4346:"6ab37e06",4358:"c8125f73",4470:"09ba3d57",4474:"8bbd1ae0",4517:"1cd1e537",4642:"aa4d3d64",4733:"4adea50e",4751:"2708452e",4754:"905d2606",4770:"a10e8b96",4782:"02123cad",4822:"757f6675",4835:"fed22594",4930:"87f6cbb8",5031:"694702b5",5058:"8e83f4c3",5092:"31dfd669",5142:"ebb12d06",5156:"4f1b061b",5164:"a9a9cdd7",5225:"f60306da",5318:"9ef07e23",5346:"6e28784c",5352:"d8ef9633",5354:"eb732b35",5420:"af4e5929",5473:"bf03dfb4",5520:"a4e12754",5560:"1fef5e92",5621:"705da866",5662:"b745c97f",5758:"eec2b250",5874:"ab9c76da",5891:"268b9162",5902:"93a94cd3",5916:"f07765d1",5953:"e2f09aed",5993:"8d9896be",6008:"9f7f72b7",6026:"d1eb290b",6034:"387cf54a",6077:"54e11233",6082:"6eaf6a22",6128:"a69e2e62",6130:"6f6abd14",6188:"de3de6b8",6223:"1150de1d",6295:"6ab4d76c",6444:"f3cbdf5a",6471:"e9110fc3",6499:"dea73694",6510:"73064308",6561:"2ae993c1",6592:"a43f01f0",6608:"06a0276c",6676:"cf6e3587",6738:"a00cf008",6748:"be2efb93",6786:"9f25b074",6898:"54fde2c4",6900:"3f4c619c",6981:"00de31d9",7244:"2f87824e",7254:"a369c600",7374:"2742a26b",7397:"ae50f701",7421:"b1e4dfaa",7432:"6fb543f0",7498:"e65ec1a2",7504:"29fa7b01",7537:"5b881c8e",7594:"407991b6",7694:"86d438db",7771:"695d51f1",7801:"c11fdfb0",7868:"ce781019",7873:"f4bf310c",7886:"83ce6ecc",7911:"6f5f6387",7923:"eb02ee5c",7925:"9c6eec39",7940:"40cb16c9",7952:"37b6a30e",8006:"059d55f2",8172:"5587b14c",8196:"818d0cb3",8206:"7cc9a0ed",8226:"118367fb",8314:"48c2670f",8328:"0a9aeab9",8330:"ee47ae48",8346:"f0f504b7",8411:"0666b8a7",8428:"8d0eb7d9",8456:"e5dc90cd",8566:"10a31ca7",8595:"f76c6c55",8688:"f33028fd",8752:"29b52b4d",8773:"a8c42a9d",8811:"677a8a15",8834:"575a2f56",8888:"37c5fc8d",8943:"82ffd9b9",8962:"32d79b90",8974:"a2034698",9108:"b6a2cf00",9110:"ac3633d5",9118:"e061e68a",9185:"229f2b29",9246:"49585332",9306:"2e157809",9327:"789d9b87",9347:"8a1e50c2",9441:"7247451c",9442:"4bcb482a",9450:"bd980b17",9520:"fffff7e9",9559:"00a2e62c",9618:"b98ea1d7",9682:"86f43b61",9698:"6c5902a2",9730:"921100d5",9777:"226e07d1",9858:"209d19bd",9958:"f23c0617"}[e]+".chunk.js",t.miniCssF=e=>"static/css/"+e+".9095b267.chunk.css",t.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||new Function("return this")()}catch(e){if("object"==typeof window)return window}}(),t.hmd=e=>((e=Object.create(e)).children||(e.children=[]),Object.defineProperty(e,"exports",{enumerable:!0,set:()=>{throw new Error("ES Modules may not assign module.exports or exports.*, Use ESM export syntax, instead: "+e.id)}}),e),t.o=(e,a)=>Object.prototype.hasOwnProperty.call(e,a),(()=>{var e={},a="maker-code-editor:";t.l=(r,c,f,o)=>{if(e[r])e[r].push(c);else{var d,n;if(void 0!==f)for(var b=document.getElementsByTagName("script"),i=0;i<b.length;i++){var s=b[i];if(s.getAttribute("src")==r||s.getAttribute("data-webpack")==a+f){d=s;break}}d||(n=!0,(d=document.createElement("script")).charset="utf-8",d.timeout=120,t.nc&&d.setAttribute("nonce",t.nc),d.setAttribute("data-webpack",a+f),d.src=t.tu(r)),e[r]=[c];var l=(a,t)=>{d.onerror=d.onload=null,clearTimeout(u);var c=e[r];if(delete e[r],d.parentNode&&d.parentNode.removeChild(d),c&&c.forEach((e=>e(t))),a)return a(t)},u=setTimeout(l.bind(null,void 0,{type:"timeout",target:d}),12e4);d.onerror=l.bind(null,d.onerror),d.onload=l.bind(null,d.onload),n&&document.head.appendChild(d)}}})(),t.r=e=>{"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},(()=>{var e;t.tt=()=>{if(void 0===e&&(e={createScriptURL:e=>e},"undefined"!=typeof trustedTypes&&trustedTypes.createPolicy))try{e=trustedTypes.createPolicy("script-url#webpack",e)}catch(e){console.warn('Could not create trusted-types policy "script-url#webpack"')}return e}})(),t.tu=e=>t.tt().createScriptURL(e),t.p="./",(()=>{var e=e=>new Promise(((a,r)=>{var c=t.miniCssF(e),f=t.p+c;if(((e,a)=>{for(var t=document.getElementsByTagName("link"),r=0;r<t.length;r++){var c=(o=t[r]).getAttribute("data-href")||o.getAttribute("href");if("stylesheet"===o.rel&&(c===e||c===a))return o}var f=document.getElementsByTagName("style");for(r=0;r<f.length;r++){var o;if((c=(o=f[r]).getAttribute("data-href"))===e||c===a)return o}})(c,f))return a();((e,a,t,r)=>{var c=document.createElement("link");c.rel="stylesheet",c.type="text/css",c.onerror=c.onload=f=>{if(c.onerror=c.onload=null,"load"===f.type)t();else{var o=f&&("load"===f.type?"missing":f.type),d=f&&f.target&&f.target.href||a,n=new Error("Loading CSS chunk "+e+" failed.\n("+d+")");n.code="CSS_CHUNK_LOAD_FAILED",n.type=o,n.request=d,c.parentNode.removeChild(c),r(n)}},c.href=a,document.head.appendChild(c)})(e,f,a,r)})),a={4577:0};t.f.miniCss=(t,r)=>{a[t]?r.push(a[t]):0!==a[t]&&{8330:1}[t]&&r.push(a[t]=e(t).then((()=>{a[t]=0}),(e=>{throw delete a[t],e})))}})(),(()=>{t.b=document.baseURI||self.location.href;var e={4577:0};t.f.j=(a,r)=>{var c=t.o(e,a)?e[a]:void 0;if(0!==c)if(c)r.push(c[2]);else if(4577!=a){var f=new Promise(((t,r)=>c=e[a]=[t,r]));r.push(c[2]=f);var o=t.p+t.u(a),d=new Error;t.l(o,(r=>{if(t.o(e,a)&&(0!==(c=e[a])&&(e[a]=void 0),c)){var f=r&&("load"===r.type?"missing":r.type),o=r&&r.target&&r.target.src;d.message="Loading chunk "+a+" failed.\n("+f+": "+o+")",d.name="ChunkLoadError",d.type=f,d.request=o,c[1](d)}}),"chunk-"+a,a)}else e[a]=0},t.O.j=a=>0===e[a];var a=(a,r)=>{var c,f,o=r[0],d=r[1],n=r[2],b=0;if(o.some((a=>0!==e[a]))){for(c in d)t.o(d,c)&&(t.m[c]=d[c]);if(n)var i=n(t)}for(a&&a(r);b<o.length;b++)f=o[b],t.o(e,f)&&e[f]&&e[f][0](),e[f]=0;return t.O(i)},r=self.webpackChunkmaker_code_editor=self.webpackChunkmaker_code_editor||[];r.forEach(a.bind(null,0)),r.push=a.bind(null,r.push.bind(r))})(),t.nc=void 0})()</script><script defer="defer" src="./7781.310041a4.js"></script><script defer="defer" src="./7448.76dca5dc.js"></script><script defer="defer" src="./3689.4ed7266c.js"></script><script defer="defer" src="./3735.2d6a02bc.js"></script><script defer="defer" src="./main.a69748e5.js"></script><link href="./static/css/main.cc196895.css" rel="stylesheet"></head><body class="ms-Fabric"><noscript>You need to enable JavaScript to enable this functionality.</noscript><div id="errorRoot" style="display:none"><label id="errorHeader" class="ms-label">Error</label> <label id="errorDescription" class="ms-label">An unexpected error occurred.</label> <button id="feedbackButton" style="display:none" class="ms-button" onclick='OfficeFirstParty.UserFeedback.CollectUserFeedback(3,1,"Extensibility\\Office Scripts",{})'><label id="feedBackText"></label></button> <label id="errorFooter" class="ms-label"></label><div class="endJustifiedFlexWrapper"><button id="refreshButton" class="ms-button" onclick="location.reload(!0)">Refresh</button></div></div><div id="loadingWrapper"><div id="loading" style="visibility:hidden"><div class="loading-indicator"></div><h2 class="ms-font-m"></h2></div></div><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 14: Virtue and Habit - Engineering Character</title>
+    <style>
+        :root {
+            --primary: #2c5282;
+            --secondary: #4299e1;
+            --success: #48bb78;
+            --warning: #ed8936;
+            --danger: #f56565;
+            --purple: #805ad5;
+            --teal: #319795;
+            --neural: #667eea;
+            --habit: #48bb78;
+            --background: #f7fafc;
+            --card-bg: #ffffff;
+            --text: #2d3748;
+            --text-light: #718096;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--background);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .progress-container {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 30px;
+            background: var(--border);
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #4299e1, #48bb78);
+            width: 0%;
+            transition: width 0.5s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .module {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            display: none;
+        }
+
+        .module.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .module h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #4299e1;
+            padding-bottom: 10px;
+        }
+
+        .module h3 {
+            color: var(--primary);
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .learning-objective {
+            background: #ebf8ff;
+            border-left: 4px solid #4299e1;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .reading-connection {
+            background: #fef5e7;
+            border-left: 4px solid #ed8936;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .reading-connection::before {
+            content: "📖 Reading Connection: ";
+            font-weight: bold;
+            color: #ed8936;
+        }
+
+        .key-concept {
+            background: #e6fffa;
+            border-left: 4px solid #319795;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .key-concept-title {
+            font-weight: bold;
+            color: #234e52;
+            margin-bottom: 8px;
+        }
+
+        .interactive-section {
+            background: #f7fafc;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .warning-box {
+            background: #fed7d7;
+            border: 3px solid #f56565;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .success-box {
+            background: #c6f6d5;
+            border: 3px solid #48bb78;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .example-box {
+            background: #edf2f7;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #4299e1;
+        }
+
+        /* Neural Network Visualization */
+        .neural-viz {
+            position: relative;
+            height: 300px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            margin: 20px 0;
+            padding: 20px;
+        }
+
+        .brain-region {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            border: 3px solid white;
+            background: rgba(255,255,255,0.2);
+            transition: all 0.3s;
+        }
+
+        .brain-region:hover {
+            transform: scale(1.1);
+            background: rgba(255,255,255,0.3);
+        }
+
+        .brain-region.pfc {
+            background: rgba(66, 153, 225, 0.8);
+        }
+
+        .brain-region.basal {
+            background: rgba(72, 187, 120, 0.8);
+        }
+
+        .neural-path {
+            position: absolute;
+            height: 3px;
+            background: white;
+            top: 50%;
+            left: 25%;
+            width: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* Habit Tracker */
+        .habit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .habit-card {
+            padding: 20px;
+            border-radius: 12px;
+            border: 3px solid var(--border);
+            background: white;
+            transition: all 0.3s;
+        }
+
+        .habit-card.automatic {
+            border-color: #48bb78;
+            background: linear-gradient(135deg, #c6f6d5, #9ae6b4);
+        }
+
+        .habit-card.manual {
+            border-color: #ed8936;
+            background: linear-gradient(135deg, #fed7aa, #fbbf24);
+        }
+
+        /* ATCF Calculator */
+        .atcf-calculator {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            border: 3px solid #805ad5;
+            margin: 20px 0;
+        }
+
+        .atcf-vector {
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+            background: #f7fafc;
+        }
+
+        .vector-slider {
+            margin: 15px 0;
+        }
+
+        .vector-slider label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .slider-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        input[type="range"] {
+            flex: 1;
+            height: 8px;
+            border-radius: 5px;
+            background: var(--border);
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #805ad5;
+            cursor: pointer;
+        }
+
+        input[type="range"]::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #805ad5;
+            cursor: pointer;
+        }
+
+        .slider-value {
+            min-width: 60px;
+            text-align: center;
+            font-weight: bold;
+            color: var(--purple);
+        }
+
+        .atcf-score {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .score-value {
+            font-size: 4em;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        /* Entropic Trough */
+        .trough-viz {
+            position: relative;
+            height: 200px;
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            margin: 20px 0;
+            padding: 20px;
+        }
+
+        .trough-path {
+            stroke: #4299e1;
+            stroke-width: 3;
+            fill: none;
+        }
+
+        /* Protocol Builder */
+        .protocol-phase {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #48bb78;
+        }
+
+        .protocol-phase h4 {
+            color: #38a169;
+            margin-bottom: 15px;
+        }
+
+        /* Concurrency Challenges */
+        .challenge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .challenge-card {
+            padding: 20px;
+            border-radius: 12px;
+            background: white;
+            border: 3px solid var(--border);
+            text-align: center;
+        }
+
+        .challenge-card.active {
+            border-color: #f56565;
+            background: #fed7d7;
+        }
+
+        /* Buttons */
+        button {
+            background: #4299e1;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background: #2c5282;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        button:disabled {
+            background: #718096;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        button.primary { background: #2c5282; }
+        button.success { background: #48bb78; }
+        button.danger { background: #f56565; }
+        button.purple { background: #805ad5; }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid var(--border);
+        }
+
+        .checkpoint {
+            background: #fff5f5;
+            border: 2px solid #f56565;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .checkpoint-title {
+            font-weight: bold;
+            color: #f56565;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 12px;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1em;
+            resize: vertical;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1em;
+        }
+
+        textarea:focus,
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #4299e1;
+        }
+
+        .completed-module {
+            background: #c6f6d5;
+            padding: 10px 15px;
+            border-radius: 6px;
+            display: inline-block;
+            margin: 5px;
+            font-size: 0.9em;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .info-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 10px; }
+            header h1 { font-size: 1.5em; }
+            .module { padding: 20px; }
+            .two-column,
+            .habit-grid,
+            .challenge-grid { grid-template-columns: 1fr; }
+        }
+
+        :focus {
+            outline: 3px solid #4299e1;
+            outline-offset: 2px;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+
+        @media (prefers-contrast: high) {
+            :root { --border: #000000; }
+            button { border: 2px solid currentColor; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        .phase-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background: #48bb78;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header role="banner">
+            <h1>Virtue and Habit</h1>
+            <p>Engineering Character: Aristotle Meets Neuroscience</p>
+            <p style="font-size: 0.9em; margin-top: 10px;">Class 14: Module III - The Individual Architect • 75-90 Minutes</p>
+        </header>
+
+        <div class="progress-container" role="region" aria-label="Learning progress">
+            <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-fill" id="progressFill">0%</div>
+            </div>
+            <div id="completedModules" aria-live="polite"></div>
+        </div>
+
+        <!-- Module 0: Introduction - You Are a Meta-Constructor -->
+        <section class="module active" id="module0" role="region" aria-labelledby="module0-title">
+            <h2 id="module0-title">Introduction: You Are a Meta-Constructor</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Understand that you are not a static object but a system in high-energy phase transition—you have "write access" to your own source code.
+            </div>
+
+            <p>To understand virtue, you must first understand <strong>what you are right now</strong>.</p>
+
+            <div style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 25px; border-radius: 12px; margin: 20px 0; text-align: center; font-size: 1.3em; font-weight: bold;">
+                You are not a static object.<br>
+                You are a system in a high-energy phase transition.
+            </div>
+
+            <h3>The Architecture of Becoming</h3>
+
+            <p>Adolescence is a process of <strong>"Source Code Refactoring"</strong>—you are rewriting your own operating system while it's running.</p>
+
+            <div class="two-column">
+                <div class="info-card" style="border-left-color: #718096;">
+                    <h4>🔒 Childhood (Read-Only Mode)</h4>
+                    <p style="margin-top: 15px;">You operated on <strong>"Legacy Code"</strong></p>
+                    <ul style="margin: 15px 0 0 20px; line-height: 2;">
+                        <li>Executed scripts from parents/culture</li>
+                        <li>Institutional Template Agreement (ITA)</li>
+                        <li>Like a bee building a hive</li>
+                        <li>Efficient but following someone else's program</li>
+                    </ul>
+                </div>
+
+                <div class="info-card" style="border-left-color: #667eea;">
+                    <h4>✏️ Adolescence (Write Access)</h4>
+                    <p style="margin-top: 15px;">You now have <strong>"Write Access"</strong></p>
+                    <ul style="margin: 15px 0 0 20px; line-height: 2;">
+                        <li>Transitioning from running code to writing code</li>
+                        <li>Can modify your own Identity Kernel</li>
+                        <li>Become the author, not just the actor</li>
+                        <li>This is what makes you human</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="key-concept">
+                <div class="key-concept-title">Meta-Constructor Defined</div>
+                <p><strong>Meta-Constructor:</strong> A physical system capable of treating its own internal code as a substrate for modification.</p>
+                <p style="margin-top: 10px;">You can not only act, but you can <em>decide what kind of actor you want to be</em>.</p>
+            </div>
+
+            <div class="warning-box">
+                <h3>⚠️ Why You Feel Angst and Confusion</h3>
+                <p>This is <strong>not a defect</strong>. It is "Thermodynamic Waste Heat" generated by the friction of rewriting your own Identity Kernel.</p>
+                <p style="margin-top: 15px;">Imagine trying to renovate a house while living in it. Of course there's dust and chaos. That's construction, not failure.</p>
+            </div>
+
+            <h3>Why This Matters for Virtue</h3>
+
+            <p>Virtue is not about "being nice." It's about <strong>Structural Engineering</strong>.</p>
+
+            <p style="margin-top: 15px;">You use <strong>Reason</strong> to select a target (who you want to be), and <strong>Habit</strong> to build the neural infrastructure to get there—ensuring you remain coherent even when stress shuts down your higher brain.</p>
+
+            <div class="reading-connection">
+                Review the introduction in your reading: "The Architecture of Becoming" (page 1) and the transcript on Meta-Constructor identity
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p><strong>Before continuing:</strong> Think about a moment recently when you felt "fake" trying to act differently than you used to. How does viewing that as "source code refactoring" rather than "being inauthentic" change how you judge yourself?</p>
+                <textarea id="checkpoint0" aria-label="Your response" placeholder="Describe a moment and how this reframes it..."></textarea>
+            </div>
+
+            <div class="navigation">
+                <button disabled>← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: Reason as Target Acquisition →</button>
+            </div>
+        </section>
+
+        <!-- Module 1: Future Pull -->
+        <section class="module" id="module1" role="region" aria-labelledby="module1-title">
+            <h2 id="module1-title">Reason as Target Acquisition: The Future Pull</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Learn to use Reason not just for calculations, but to design a Desired Future State that pulls you forward instead of being pushed by past trauma.
+            </div>
+
+            <p>Aristotle argued that the function of human Reason (Logos) is to identify the <strong>Telos</strong> (The Goal/End).</p>
+
+            <p style="margin-top: 15px;">In computational terms, this is activating <strong>Future Pull</strong>.</p>
+
+            <h3>The Problem: Temporal Myopia</h3>
+
+            <div class="warning-box">
+                <h3>The Collapse of the Future Horizon</h3>
+                <p>Most people drift because they lack a target. They are <strong>pushed by the past</strong> (trauma, habits) rather than <strong>pulled by the future</strong>.</p>
+                <ul style="margin: 15px 0 0 30px; line-height: 2;">
+                    <li>When your identity is unstable (high Morphic Debt), your "Future Horizon" collapses</li>
+                    <li>You cannot see past the weekend</li>
+                    <li>If the future has no reality to you, there's no rational reason to preserve energy today</li>
+                    <li>Result: You optimize for immediate pleasure, sacrificing your Future Self</li>
+                </ul>
+            </div>
+
+            <div class="example-box">
+                <h4>Temporal Myopia in Action</h4>
+                <p><strong>Scenario:</strong> You know you should study for an exam three months away, but you scroll TikTok instead.</p>
+                <p style="margin-top: 10px;"><strong>Why?</strong> The Future Self who will take that exam feels like a "fuzzy concept"—not real enough to motivate saving energy for.</p>
+                <p style="margin-top: 10px;"><strong>The only logical move is to optimize for right now.</strong></p>
+            </div>
+
+            <h3>The Solution: Design a Desired Future State</h3>
+
+            <p>You use Reason not just to calculate math problems, but to <strong>design a configuration of your Identity Kernel</strong> that minimizes the distance between who you are and who you want to be.</p>
+
+            <div class="interactive-section" role="application" aria-label="Future self designer">
+                <h3>Interactive: Design Your Future Self</h3>
+                <p style="margin-bottom: 20px;"><strong>Create a high-definition map of who you want to be:</strong></p>
+
+                <div class="vector-slider">
+                    <label for="futureRole">In 10 years, what role/profession do you see yourself in?</label>
+                    <input type="text" id="futureRole" placeholder="E.g., 'Nurse manager', 'Software architect', 'Small business owner'">
+                </div>
+
+                <div class="vector-slider">
+                    <label for="futureValues">What are 3 values that define your Future Self? (Legacy Values)</label>
+                    <textarea id="futureValues" placeholder="E.g., 'Reliable - people can count on me. Creative - I solve problems innovatively. Compassionate - I notice when others are struggling.'"></textarea>
+                </div>
+
+                <div class="vector-slider">
+                    <label for="futureDay">Describe a typical Tuesday in your Future Self's life:</label>
+                    <textarea id="futureDay" placeholder="Make it vivid and specific. What time do you wake up? What do you do? Who do you interact with? How do you feel?"></textarea>
+                </div>
+
+                <button onclick="analyzeFuturePull()" class="success" style="width: 100%; margin-top: 15px;">Analyze My Future Pull Strength</button>
+
+                <div id="futurePullResult" style="display: none; margin-top: 20px;"></div>
+            </div>
+
+            <div class="key-concept">
+                <div class="key-concept-title">Once the Target is Locked</div>
+                <p>Every decision becomes a binary check:</p>
+                <p style="margin-top: 15px; text-align: center; font-size: 1.2em; font-weight: bold;">
+                    "Does this action pull me toward my Future Self<br>or push me away?"
+                </p>
+            </div>
+
+            <div class="reading-connection">
+                Review "Reason as Target Acquisition: The Future Pull" in your reading (pages 1-2) and the transcript discussion on temporal myopia
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Look at your "Future Horizon" right now. Is it a vague fog, or a high-definition map? How does having (or not having) a clear Future Self change your motivation to study tonight versus party?</p>
+                <textarea id="checkpoint1" aria-label="Your future horizon analysis" placeholder="Assess your Future Horizon clarity..."></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: The Sapolsky Limit →</button>
+            </div>
+        </section>
+
+        <!-- Module 2: Sapolsky Limit & Myelination -->
+        <section class="module" id="module2" role="region" aria-labelledby="module2-title">
+            <h2 id="module2-title">The Thermodynamics of Habit: Defeating the Sapolsky Limit</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Understand the biological constraint (Sapolsky Limit) and why habits (myelination) are the only defense against PFC collapse under stress.
+            </div>
+
+            <p>Knowing the target (Reason) is <strong>not enough</strong>. You can know you should study, but still scroll TikTok.</p>
+
+            <p style="margin-top: 15px;">This is the gap between <strong>Instruction and Execution</strong>.</p>
+
+            <h3>The Biological Constraint: The Sapolsky Limit</h3>
+
+            <div class="neural-viz" role="img" aria-label="Brain regions under stress">
+                <div class="brain-region pfc">
+                    <span>Prefrontal</span>
+                    <span>Cortex</span>
+                    <small style="font-size: 0.7em; margin-top: 5px;">(Manual Mode)</small>
+                </div>
+                <div class="neural-path" aria-hidden="true"></div>
+                <div class="brain-region basal">
+                    <span>Basal</span>
+                    <span>Ganglia</span>
+                    <small style="font-size: 0.7em; margin-top: 5px;">(Automatic Mode)</small>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <h3>⚡ The Sapolsky Limit Explained</h3>
+                <p><strong>The Prefrontal Cortex (PFC)</strong> does your "Meta-Construction" and ethical reasoning.</p>
+                <p style="margin-top: 15px;"><strong>The Problem:</strong> It's EXPENSIVE. Runs in "Manual Mode" and guzzles energy.</p>
+                <ul style="margin: 15px 0 0 30px; line-height: 2;">
+                    <li>When stress rises</li>
+                    <li>When glucose falls</li>
+                    <li>When you're tired or hungry</li>
+                </ul>
+                <p style="margin-top: 15px; font-weight: bold;">→ The PFC crashes. It shuts down to save energy. This is the SAPOLSKY LIMIT.</p>
+            </div>
+
+            <h3>What Happens When the PFC Crashes?</h3>
+
+            <div class="two-column">
+                <div style="background: #fed7d7; padding: 20px; border-radius: 8px; border: 3px solid #f56565;">
+                    <h4 style="color: #f56565; margin-bottom: 15px;">❌ Without Good Habits</h4>
+                    <p>You revert to <strong>Default Mode Network</strong> (Automatic Mode)</p>
+                    <p style="margin-top: 15px;">If your default is:</p>
+                    <ul style="margin: 10px 0 0 20px; line-height: 2;">
+                        <li>"Legacy Code" → You throw tantrums like a toddler</li>
+                        <li>"Unrefined Impulse" → You act like an animal</li>
+                    </ul>
+                    <p style="margin-top: 15px; font-weight: bold;">You become someone you don't want to be.</p>
+                </div>
+
+                <div style="background: #c6f6d5; padding: 20px; border-radius: 8px; border: 3px solid #48bb78;">
+                    <h4 style="color: #38a169; margin-bottom: 15px;">✓ With Good Habits (Myelination)</h4>
+                    <p>Your <strong>Automatic Mode is programmed to be good</strong></p>
+                    <p style="margin-top: 15px;">Through repetition, you've:</p>
+                    <ul style="margin: 10px 0 0 20px; line-height: 2;">
+                        <li>Wrapped neural circuits in myelin (insulation)</li>
+                        <li>Moved behavior from fragile PFC to robust Basal Ganglia</li>
+                    </ul>
+                    <p style="margin-top: 15px; font-weight: bold;">Even exhausted, you still act ethically.</p>
+                </div>
+            </div>
+
+            <div class="key-concept">
+                <div class="key-concept-title">Aristotle's Hexis = Myelination</div>
+                <p><strong>Hexis (Habit):</strong> Aristotle's ancient term for what neuroscience now calls myelination.</p>
+                <p style="margin-top: 10px;">A <strong>Virtuous Person</strong> is someone whose "Automatic Mode" is programmed to be good.</p>
+                <p style="margin-top: 10px; font-style: italic;">"We do not rise to the level of our goals; we fall to the level of our systems (habits)."</p>
+            </div>
+
+            <h3>Interactive: The Sapolsky Defense Audit</h3>
+
+            <div class="interactive-section" role="application" aria-label="Habit mode analyzer">
+                <p><strong>Identify your habits and whether they're in Manual or Automatic Mode:</strong></p>
+
+                <div id="habitList">
+                    <!-- Habits will be added here -->
+                </div>
+
+                <div style="margin-top: 20px;">
+                    <input type="text" id="newHabit" placeholder="Enter a habit (e.g., 'Listening before speaking')">
+                    <div style="margin-top: 10px; display: flex; gap: 10px;">
+                        <button onclick="addHabit('automatic')" class="success">Add as Automatic (Myelinated)</button>
+                        <button onclick="addHabit('manual')" class="warning" style="background: #ed8936;">Add as Manual (Still Working On It)</button>
+                    </div>
+                </div>
+
+                <div id="habitAnalysis" style="display: none; margin-top: 30px;"></div>
+            </div>
+
+            <div class="example-box">
+                <h4>Real-World Example: The Stress Test</h4>
+                <p><strong>Scenario:</strong> You come home after a brutal day. You're tired, hungry, stressed.</p>
+                <p style="margin-top: 10px;"><strong>Your partner mentions the dishes in the sink.</strong></p>
+                <p style="margin-top: 15px; font-weight: bold;">Test Question: Do you yell, or do you pause?</p>
+                <p style="margin-top: 10px;">If "pause before reacting" is myelinated (automatic), you'll still do it even when your PFC is offline. If it's not myelinated, you'll revert to your worst impulse.</p>
+            </div>
+
+            <div class="reading-connection">
+                Review "The Thermodynamics of Habit: Defeating the Sapolsky Limit" in your reading (pages 2-3) and the transcript on structural integrity
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Identify one virtue you possess that is fully myelinated (you do it automatically, even when tired). Then identify one that's still in "Manual Mode" (requires effort). What's your plan to myelinate the second one?</p>
+                <textarea id="checkpoint2" aria-label="Your habit analysis" placeholder="Automatic habit vs Manual habit..."></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: The Entropic Trough →</button>
+            </div>
+        </section>
+
+        <!-- Module 3: Entropic Trough -->
+        <section class="module" id="module3" role="region" aria-labelledby="module3-title">
+            <h2 id="module3-title">The Entropic Trough: The Pain of Construction</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Understand why building new habits feels terrible (Entropic Trough) and recognize that this discomfort is a signal of successful rewriting, not failure.
+            </div>
+
+            <p>You might ask: <strong>"If virtue is just habit, why is it so hard?"</strong></p>
+
+            <p style="margin-top: 15px;">Because you are in the <strong>Entropic Trough</strong>.</p>
+
+            <h3>The Physics of Habit Formation</h3>
+
+            <div class="trough-viz">
+                <svg width="100%" height="100%" viewBox="0 0 600 160">
+                    <defs>
+                        <linearGradient id="troughGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#4299e1;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#f56565;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#48bb78;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Trough curve -->
+                    <path class="trough-path" d="M 50,50 Q 200,50 300,120 T 550,50" stroke="url(#troughGradient)" stroke-width="4"/>
+                    <!-- Labels -->
+                    <text x="50" y="40" font-size="12" fill="#4299e1" font-weight="bold">Old Habit</text>
+                    <text x="250" y="145" font-size="12" fill="#f56565" font-weight="bold" text-anchor="middle">ENTROPIC TROUGH</text>
+                    <text x="480" y="40" font-size="12" fill="#48bb78" font-weight="bold">New Habit</text>
+                    <!-- Annotations -->
+                    <text x="50" y="70" font-size="10" fill="#718096">Low Entropy</text>
+                    <text x="50" y="85" font-size="10" fill="#718096">(Stable)</text>
+                    <text x="240" y="100" font-size="10" fill="#718096" text-anchor="middle">High Entropy</text>
+                    <text x="240" y="115" font-size="10" fill="#718096" text-anchor="middle">(Chaos/Liminality)</text>
+                    <text x="520" y="70" font-size="10" fill="#718096">Low Entropy</text>
+                    <text x="520" y="85" font-size="10" fill="#718096">(New Stable)</text>
+                </svg>
+            </div>
+
+            <div class="warning-box">
+                <h3>⚠️ Why It Feels Terrible</h3>
+                <p>To build the new habit, you have to <strong>dismantle the old one</strong>. You have to "prune" old synaptic connections.</p>
+                <p style="margin-top: 15px;"><strong>This creates maximum entropy—a state of Liminality:</strong></p>
+                <ul style="margin: 15px 0 0 30px; line-height: 2;">
+                    <li>You feel "fake" when trying to act differently</li>
+                    <li>You feel "hollow" because you've shed childhood certainty but haven't stabilized the adult self</li>
+                    <li>You're neither who you were nor who you're trying to be</li>
+                </ul>
+            </div>
+
+            <div class="key-concept">
+                <div class="key-concept-title">The Geometric Error Signal</div>
+                <p>That awkwardness you feel? That resistance?</p>
+                <p style="margin-top: 15px; font-weight: bold;">It's not a sign you're failing. It's a sign the system is SUCCESSFULLY rewriting itself.</p>
+                <p style="margin-top: 15px;">The friction is the heat of construction. It's <em>supposed</em> to feel a bit off.</p>
+            </div>
+
+            <h3>The Only Way Out is Through</h3>
+
+            <p>You cannot avoid the Entropic Trough. But you can understand it.</p>
+
+            <div class="example-box">
+                <h4>Example: Learning to Listen</h4>
+                <p><strong>Week 1-2:</strong> You feel like you're wearing a costume. "This isn't me. I'm just pretending to be patient."</p>
+                <p style="margin-top: 10px;"><strong>Week 3-4:</strong> Still feels effortful. You catch yourself interrupting, have to manually stop.</p>
+                <p style="margin-top: 10px;"><strong>Week 5-8:</strong> Starting to feel more natural. The pause before speaking happens with less conscious effort.</p>
+                <p style="margin-top: 10px;"><strong>Week 10+:</strong> It's automatic. You don't even think about it. You've exited the trough.</p>
+            </div>
+
+            <h3>Interactive: Track Your Trough Position</h3>
+
+            <div class="interactive-section" role="application" aria-label="Entropic trough position tracker">
+                <p><strong>Select a habit you're currently working on and assess where you are in the trough:</strong></p>
+
+                <div class="vector-slider">
+                    <label for="targetHabit">What habit are you building?</label>
+                    <input type="text" id="targetHabit" placeholder="E.g., 'Exercising daily', 'Not checking phone first thing in morning'">
+                </div>
+
+                <div class="vector-slider">
+                    <label for="troughPosition">Where are you in the process?</label>
+                    <select id="troughPosition">
+                        <option value="">Select your stage...</option>
+                        <option value="1">Just started - feels completely fake and forced</option>
+                        <option value="2">In the thick of it - very effortful, considering quitting</option>
+                        <option value="3">Seeing glimpses - occasionally feels natural</option>
+                        <option value="4">Mostly automatic - only fails under high stress</option>
+                        <option value="5">Fully myelinated - happens without thinking</option>
+                    </select>
+                </div>
+
+                <div class="vector-slider">
+                    <label for="troughFeeling">How does it feel right now?</label>
+                    <textarea id="troughFeeling" placeholder="Describe the discomfort, resistance, or progress you're experiencing..."></textarea>
+                </div>
+
+                <button onclick="analyzeTroughPosition()" class="success" style="width: 100%; margin-top: 15px;">Analyze My Position in the Trough</button>
+
+                <div id="troughResult" style="display: none; margin-top: 20px;"></div>
+            </div>
+
+            <div class="reading-connection">
+                Review "The Entropic Trough: The Pain of Construction" in your reading (page 3) and the transcript on geometric error signals
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Think of a time you tried to change a habit and gave up because it felt "fake" or "not like you." How does understanding the Entropic Trough as inevitable construction heat (not personal failure) change your willingness to try again?</p>
+                <textarea id="checkpoint3" aria-label="Your trough reflection" placeholder="Reframe a past 'failure' as being in the trough..."></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: ATCF - Measuring Coherence →</button>
+            </div>
+        </section>
+
+        <!-- Module 4: ATCF Calculator -->
+        <section class="module" id="module4" role="region" aria-labelledby="module4-title">
+            <h2 id="module4-title">Measuring the Soul: The ATCF</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Learn to measure your ethical health using the Adaptive Temporal Consistency Function (ATCF) across four vectors: Past, Present, Future, and Freedom.
+            </div>
+
+            <p>If Virtue is a habit, how do we know if we have it?</p>
+
+            <p style="margin-top: 15px;">Aristotle would watch a person over a lifetime. We can model this using the <strong>Adaptive Temporal Consistency Function (ATCF)</strong>.</p>
+
+            <div class="key-concept">
+                <div class="key-concept-title">ATCF: Your Coherence Meter</div>
+                <p>The ATCF tracks the integration of your identity across time. It measures whether your Past, Present, Future, and Freedom are aligned.</p>
+                <p style="margin-top: 15px;"><strong>High-Integrity ATCF = You are a low-entropy system (virtuous)</strong></p>
+            </div>
+
+            <h3>The Four Vectors of ATCF</h3>
+
+            <div class="atcf-calculator" role="application" aria-label="ATCF calculator">
+                <h3 style="color: #805ad5; margin-bottom: 20px;">Calculate Your ATCF Score</h3>
+
+                <!-- Vector 1: Past -->
+                <div class="atcf-vector" style="border-left: 4px solid #4299e1;">
+                    <h4 style="color: #4299e1; margin-bottom: 15px;">Vector 1: Autobiographical Continuity (The Past)</h4>
+                    <p style="margin-bottom: 15px;"><strong>Aristotelian Check:</strong> Do you own your past actions?</p>
+                    <p style="margin-bottom: 15px; font-size: 0.95em;">
+                        <strong>Low Coherence:</strong> "That wasn't me, I was different then, I didn't mean it"<br>
+                        <strong>High Coherence:</strong> "I made a mistake. It's part of my history. I learned from it."
+                    </p>
+                    
+                    <div class="vector-slider">
+                        <label for="pastSlider">Rate your autobiographical continuity:</label>
+                        <div class="slider-container">
+                            <span style="font-size: 0.85em;">Fragmented</span>
+                            <input type="range" id="pastSlider" min="0" max="100" value="50">
+                            <span style="font-size: 0.85em;">Integrated</span>
+                            <span class="slider-value" id="pastValue">50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vector 2: Present -->
+                <div class="atcf-vector" style="border-left: 4px solid #48bb78;">
+                    <h4 style="color: #38a169; margin-bottom: 15px;">Vector 2: Present-Time Integration (The Now)</h4>
+                    <p style="margin-bottom: 15px;"><strong>Aristotelian Check:</strong> Can you regulate impulses in real-time?</p>
+                    <p style="margin-bottom: 15px; font-size: 0.95em;">
+                        <strong>Low Coherence:</strong> Latency mismatch—feel anger, immediately punch<br>
+                        <strong>High Coherence:</strong> Feel anger, but habit of patience engages automatically
+                    </p>
+                    
+                    <div class="vector-slider">
+                        <label for="presentSlider">Rate your impulse regulation:</label>
+                        <div class="slider-container">
+                            <span style="font-size: 0.85em;">Reactive</span>
+                            <input type="range" id="presentSlider" min="0" max="100" value="50">
+                            <span style="font-size: 0.85em;">Regulated</span>
+                            <span class="slider-value" id="presentValue">50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vector 3: Future -->
+                <div class="atcf-vector" style="border-left: 4px solid #ed8936;">
+                    <h4 style="color: #d97706; margin-bottom: 15px;">Vector 3: Prospective Coherence (The Future)</h4>
+                    <p style="margin-bottom: 15px;"><strong>Aristotelian Check:</strong> Does your current action serve your Telos?</p>
+                    <p style="margin-bottom: 15px; font-size: 0.95em;">
+                        <strong>Low Coherence:</strong> Temporal myopia—can't see past Friday<br>
+                        <strong>High Coherence:</strong> High-definition map of Future Self, pulling you forward
+                    </p>
+                    
+                    <div class="vector-slider">
+                        <label for="futureSlider">Rate your prospective coherence:</label>
+                        <div class="slider-container">
+                            <span style="font-size: 0.85em;">Myopic</span>
+                            <input type="range" id="futureSlider" min="0" max="100" value="50">
+                            <span style="font-size: 0.85em;">Clear Vision</span>
+                            <span class="slider-value" id="futureValue">50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vector 4: Freedom -->
+                <div class="atcf-vector" style="border-left: 4px solid #805ad5;">
+                    <h4 style="color: #805ad5; margin-bottom: 15px;">Vector 4: Meta-Constructive Freedom (The Write Head)</h4>
+                    <p style="margin-bottom: 15px;"><strong>Aristotelian Check:</strong> Are you the author of your habits?</p>
+                    <p style="margin-bottom: 15px; font-size: 0.95em;">
+                        <strong>Low Coherence:</strong> Foreclosure—running parent/peer code without questioning<br>
+                        <strong>High Coherence:</strong> Sovereignty—consciously audited and rewritten your code
+                    </p>
+                    
+                    <div class="vector-slider">
+                        <label for="freedomSlider">Rate your meta-constructive freedom:</label>
+                        <div class="slider-container">
+                            <span style="font-size: 0.85em;">Foreclosed</span>
+                            <input type="range" id="freedomSlider" min="0" max="100" value="50">
+                            <span style="font-size: 0.85em;">Sovereign</span>
+                            <span class="slider-value" id="freedomValue">50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button onclick="calculateATCF()" class="success" style="width: 100%; margin-top: 20px; padding: 15px; font-size: 1.1em;">
+                    Calculate My ATCF Score
+                </button>
+
+                <div id="atcfScore" style="display: none;"></div>
+            </div>
+
+            <div class="reading-connection">
+                Review "Measuring the Soul: The ATCF" in your reading (pages 3-4) for detailed descriptions of each vector
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Which of the four ATCF vectors (Past, Present, Future, Freedom) is your weakest? What specific habit could you build to strengthen that vector?</p>
+                <textarea id="checkpoint4" aria-label="Your ATCF analysis" placeholder="Identify your weakest vector and a habit to strengthen it..."></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: Crisis of Concurrency →</button>
+            </div>
+        </section>
+
+        <!-- Module 5: Crisis of Concurrency -->
+        <section class="module" id="module5" role="region" aria-labelledby="module5-title">
+            <h2 id="module5-title">The Crisis of Concurrency: Why It's Harder for You</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Understand the four concurrency challenges that make virtue-building harder during adolescence and young adulthood—and approach yourself with radical self-compassion.
+            </div>
+
+            <p>If the Habit Installation Protocol sounds difficult, that's because it is. And for you, as an adolescent or young adult, it's <strong>mathematically harder</strong> than for fully matured adults.</p>
+
+            <div class="warning-box">
+                <h3>⚠️ The Aristotelian Glitch</h3>
+                <p>Aristotle wrote his Ethics for mature Greek men who had already stabilized their identities. He assumed stable "hardware" and smooth-running "software."</p>
+                <p style="margin-top: 15px;"><strong>But you are attempting to install Virtues while your entire operating system is undergoing a Canonical Transformation.</strong></p>
+            </div>
+
+            <h3>The Four Concurrency Challenges</h3>
+
+            <div class="challenge-grid">
+                <div class="challenge-card">
+                    <h4 style="margin-bottom: 15px;">1️⃣ Somatic Interrupt</h4>
+                    <p style="font-size: 0.9em;">Hardware Upgrade</p>
+                </div>
+                <div class="challenge-card">
+                    <h4 style="margin-bottom: 15px;">2️⃣ DNS Switching</h4>
+                    <p style="font-size: 0.9em;">Software Migration</p>
+                </div>
+                <div class="challenge-card">
+                    <h4 style="margin-bottom: 15px;">3️⃣ Rationality Gap</h4>
+                    <p style="font-size: 0.9em;">Latency Mismatch</p>
+                </div>
+                <div class="challenge-card">
+                    <h4 style="margin-bottom: 15px;">4️⃣ Morphic Debt</h4>
+                    <p style="font-size: 0.9em;">Thermodynamic Drag</p>
+                </div>
+            </div>
+
+            <div class="interactive-section" role="application" aria-label="Concurrency challenge assessment">
+                <h3>Interactive: Identify Your Concurrency Challenges</h3>
+                <p style="margin-bottom: 20px;"><strong>Check which challenges you're currently experiencing:</strong></p>
+
+                <div style="margin: 20px 0;">
+                    <label style="display: flex; align-items: flex-start; margin: 15px 0; cursor: pointer;">
+                        <input type="checkbox" id="challenge1" style="margin-right: 15px; margin-top: 5px; width: 20px; height: 20px;">
+                        <div>
+                            <strong style="display: block; margin-bottom: 5px;">Challenge 1: Somatic Interrupt (Hardware Upgrade)</strong>
+                            <p style="font-size: 0.9em; line-height: 1.6;">Your body is changing rapidly (hormones, growth). Your brain's map of your body is constantly out of date. That awkwardness, bumping into things—that's your brain burning massive energy just to figure out where you are in space. This energy is NOT going to your PFC.</p>
+                        </div>
+                    </label>
+
+                    <label style="display: flex; align-items: flex-start; margin: 15px 0; cursor: pointer;">
+                        <input type="checkbox" id="challenge2" style="margin-right: 15px; margin-top: 5px; width: 20px; height: 20px;">
+                        <div>
+                            <strong style="display: block; margin-bottom: 5px;">Challenge 2: DNS Switching (Software Migration)</strong>
+                            <p style="font-size: 0.9em; line-height: 1.6;">You're redirecting your "source of truth" from parents to peers. Your brain processes social rejection as signal failure—using the same circuits as physical pain. Aristotle says "stand alone and do the right thing," but your biology is screaming "DANGER" when you're alone.</p>
+                        </div>
+                    </label>
+
+                    <label style="display: flex; align-items: flex-start; margin: 15px 0; cursor: pointer;">
+                        <input type="checkbox" id="challenge3" style="margin-right: 15px; margin-top: 5px; width: 20px; height: 20px;">
+                        <div>
+                            <strong style="display: block; margin-bottom: 5px;">Challenge 3: Rationality Gap (Latency Mismatch)</strong>
+                            <p style="font-size: 0.9em; line-height: 1.6;">You're driving a Ferrari with bicycle brakes. Your Limbic System (emotion/reward) matured early—high horsepower for feeling intensity. But your PFC (inhibition/planning) doesn't finish myelinating until your mid-20s. The "go" signal travels faster than the "stop" signal. Impulsivity isn't a moral failure; it's a hardware latency issue.</p>
+                        </div>
+                    </label>
+
+                    <label style="display: flex; align-items: flex-start; margin: 15px 0; cursor: pointer;">
+                        <input type="checkbox" id="challenge4" style="margin-right: 15px; margin-top: 5px; width: 20px; height: 20px;">
+                        <div>
+                            <strong style="display: block; margin-bottom: 5px;">Challenge 4: Thermodynamic Drag (Morphic Debt)</strong>
+                            <p style="font-size: 0.9em; line-height: 1.6;">Your internal self (PRF) is evolving faster than your external role (ITA). You have to "Mask"—performing the role of "Good Child" or "Student" while feeling like someone else entirely. Running this simulation is computationally expensive. It creates drag on your system, leaving even less fuel for the real work.</p>
+                        </div>
+                    </label>
+                </div>
+
+                <button onclick="analyzeConcurrency()" class="success" style="width: 100%; margin-top: 15px;">Analyze My Concurrency Load</button>
+
+                <div id="concurrencyResult" style="display: none; margin-top: 20px;"></div>
+            </div>
+
+            <div class="success-box">
+                <h3 style="color: #38a169; margin-bottom: 15px;">✓ The Compassion Mandate</h3>
+                <p style="font-size: 1.1em; font-weight: bold;">Being a teenager is hard because you are doing Heavy Lifting (Refactoring Identity) with Limited Fuel (Sapolsky Limit) and Unfinished Tools (Unmyelinated PFC).</p>
+                <p style="margin-top: 15px;">Aristotle is still the goal. We must build these habits.</p>
+                <p style="margin-top: 15px;"><strong>But we must build them with Compassion.</strong></p>
+                <p style="margin-top: 15px;">You are not just "behaving badly"—you are managing a high-energy construction site.</p>
+            </div>
+
+            <div class="reading-connection">
+                Review "The Crisis of Concurrency" in your reading (pages 5-6) for detailed explanations of each challenge
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Reflect on the "Somatic Interrupt" concept. Can you identify a moment where your physical changes or social sensitivity made you act "out of character"? How does viewing this as a "Geometric Error Signal" rather than a character flaw change how you judge yourself?</p>
+                <textarea id="checkpoint5" aria-label="Your concurrency reflection" placeholder="Reframe an out-of-character moment..."></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: Habit Installation Protocol →</button>
+            </div>
+        </section>
+
+        <!-- Module 6: Habit Installation Protocol -->
+        <section class="module" id="module6" role="region" aria-labelledby="module6-title">
+            <h2 id="module6-title">Practical Application: The Habit Installation Protocol</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Learn the four-phase protocol for installing a new virtue (habit) and build a concrete plan for one specific behavior.
+            </div>
+
+            <p>How do you install a new Virtue? You treat it like a <strong>software deployment</strong>.</p>
+
+            <h3>The Four Phases</h3>
+
+            <div class="protocol-phase">
+                <h4><span class="phase-number">1</span>Phase 1: The Design (Use Reason)</h4>
+                <p style="margin-top: 15px;">Use your PFC when it's fresh (morning) to identify a specific "Legacy Value" you want to create.</p>
+                <p style="margin-top: 10px;"><strong>Goal:</strong> "I want to be a person who listens before speaking." (Not vague "be patient"—make it measurable)</p>
+                <p style="margin-top: 10px; font-style: italic;">This increases my Legacy Value as a leader and teammate.</p>
+            </div>
+
+            <div class="protocol-phase">
+                <h4><span class="phase-number">2</span>Phase 2: The Manual Override (Enkrateia)</h4>
+                <p style="margin-top: 15px;">Acknowledge the cost. For the next 30 days, this behavior will be <strong>exothermic</strong>—it will burn glucose and feel unnatural.</p>
+                <p style="margin-top: 10px;"><strong>You will hit the Entropic Trough</strong> where you feel fake.</p>
+                <p style="margin-top: 15px;"><strong>Action:</strong> Use "Exo-Constructors" (External Tools):</p>
+                <ul style="margin: 10px 0 0 30px; line-height: 2;">
+                    <li>Sticky note on computer: "WAIT"</li>
+                    <li>Friend who signals if you interrupt</li>
+                    <li>Phone alarm before meetings: "Listen first"</li>
+                </ul>
+                <p style="margin-top: 10px; font-style: italic;">Offload the energy cost. Don't rely on fragile willpower alone.</p>
+            </div>
+
+            <div class="protocol-phase">
+                <h4><span class="phase-number">3</span>Phase 3: The Myelination (The Repetition)</h4>
+                <p style="margin-top: 15px;"><strong>Do it 100 times.</strong> Do not worry about "feeling" sincere. Just execute the code.</p>
+                <p style="margin-top: 15px;"><strong>Neuroscience:</strong> You are literally wrapping the axon in fat (myelin). You are moving the behavior from the fragile PFC to the robust Basal Ganglia.</p>
+                <p style="margin-top: 10px;">Track your reps. Celebrate hitting milestones (25 times, 50 times, 75 times).</p>
+            </div>
+
+            <div class="protocol-phase">
+                <h4><span class="phase-number">4</span>Phase 4: The Stress Test (The Sapolsky Limit)</h4>
+                <p style="margin-top: 15px;">Wait for a bad day. You're tired, hungry, stressed.</p>
+                <p style="margin-top: 15px;"><strong>The Test:</strong> Do you still execute the behavior?</p>
+                <ul style="margin: 15px 0 0 30px; line-height: 2;">
+                    <li><strong>If Yes:</strong> Congratulations. You have achieved Hexis. The Virtue is now part of your Trunk layer. It's safe from entropy.</li>
+                    <li><strong>If No:</strong> You need more reps. The myelination isn't complete. That's data, not failure. Keep going.</li>
+                </ul>
+            </div>
+
+            <h3>Interactive: Build Your Installation Plan</h3>
+
+            <div class="interactive-section" role="application" aria-label="Habit installation protocol builder">
+                <div class="vector-slider">
+                    <label for="habitGoal"><strong>Phase 1 - The Design:</strong> What specific virtue/habit do you want to install?</label>
+                    <textarea id="habitGoal" placeholder="Be very specific. Not 'be more patient' but 'pause 10 seconds before responding when I feel angry'"></textarea>
+                </div>
+
+                <div class="vector-slider">
+                    <label for="whyHabit">Why is this important? (Connect to your Future Self)</label>
+                    <textarea id="whyHabit" placeholder="How does this serve your Telos? What Legacy Value does it create?"></textarea>
+                </div>
+
+                <div class="vector-slider">
+                    <label for="exoConstructors"><strong>Phase 2 - Manual Override:</strong> What Exo-Constructors (external tools) will you use?</label>
+                    <textarea id="exoConstructors" placeholder="List specific tools: sticky notes, phone reminders, accountability partner, etc."></textarea>
+                </div>
+
+                <div class="vector-slider">
+                    <label for="repTracking"><strong>Phase 3 - Myelination:</strong> How will you track your 100 reps?</label>
+                    <textarea id="repTracking" placeholder="E.g., 'Tally marks in notebook', 'Habit tracking app', 'Calendar checkmarks'"></textarea>
+                </div>
+
+                <div class="vector-slider">
+                    <label for="stressTest"><strong>Phase 4 - Stress Test:</strong> How will you know when it's truly myelinated?</label>
+                    <textarea id="stressTest" placeholder="Describe the stress scenario that will test if this habit is automatic"></textarea>
+                </div>
+
+                <button onclick="finalizeProtocol()" class="success" style="width: 100%; margin-top: 15px;">Finalize My Habit Installation Protocol</button>
+
+                <div id="protocolResult" style="display: none; margin-top: 20px;"></div>
+            </div>
+
+            <div class="reading-connection">
+                Review "Practical Application: The Habit Installation Protocol" in your reading (pages 4-5) and the transcript discussion of the four phases
+            </div>
+
+            <div style="background: #c6f6d5; padding: 20px; border-radius: 8px; margin: 30px 0; text-align: center;">
+                <h3 style="margin-bottom: 10px;">🎓 Class 14 Complete!</h3>
+                <p><strong>You now understand virtue as engineering:</strong></p>
+                <ul style="text-align: left; margin: 10px auto; max-width: 600px; line-height: 2;">
+                    <li>You are a Meta-Constructor with write access to your identity</li>
+                    <li>Future Pull (clear Telos) beats being pushed by past trauma</li>
+                    <li>Sapolsky Limit: PFC crashes under stress without good habits</li>
+                    <li>Entropic Trough: discomfort is construction heat, not failure</li>
+                    <li>ATCF: measure coherence across Past, Present, Future, Freedom</li>
+                    <li>Concurrency: you're doing this while OS is upgrading—compassion required</li>
+                    <li>4-Phase Protocol: Design, Manual Override, Myelination, Stress Test</li>
+                </ul>
+                <p style="margin-top: 15px; font-weight: bold;">You have the blueprint. Now build.</p>
+                <button onclick="downloadResponses()" class="success" style="margin-top: 15px;">
+                    📥 Download Your Virtue Engineering Plan
+                </button>
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Final Study Questions</div>
+                <p>Answer the three study questions from your reading:</p>
+                <ol style="margin: 15px 0 15px 20px; line-height: 2;">
+                    <li><strong>The Hexis Audit:</strong> One fully myelinated virtue + one in Manual Mode + myelination plan</li>
+                    <li><strong>The Somatic Check:</strong> Moment when physical/social changes made you act out of character + reframe as geometric error signal</li>
+                    <li><strong>The Future Pull:</strong> Is your Future Horizon vague fog or high-definition map? Three specific Legacy Values?</li>
+                </ol>
+                <textarea id="checkpointFinal" aria-label="Your final synthesis" placeholder="Answer all three study questions..." style="min-height: 150px;"></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="location.reload()" class="primary">↻ Start Over</button>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // State management
+        let currentModule = 0;
+        const totalModules = 7;
+        let habits = {
+            automatic: [],
+            manual: []
+        };
+        let responses = {};
+
+        // Progress tracking
+        function updateProgress() {
+            const progress = Math.round((currentModule / totalModules) * 100);
+            const progressFill = document.getElementById('progressFill');
+            progressFill.style.width = progress + '%';
+            progressFill.textContent = progress + '%';
+            progressFill.setAttribute('aria-valuenow', progress);
+
+            const completed = document.getElementById('completedModules');
+            const moduleNames = [
+                'Introduction', 'Future Pull', 'Sapolsky Limit',
+                'Entropic Trough', 'ATCF Calculator', 'Concurrency', 'Habit Protocol'
+            ];
+            
+            let html = '';
+            for (let i = 0; i < currentModule; i++) {
+                html += '<span class="completed-module">✓ ' + moduleNames[i] + '</span>';
+            }
+            completed.innerHTML = html;
+        }
+
+        // Navigation
+        function nextModule() {
+            document.getElementById('module' + currentModule).classList.remove('active');
+            currentModule++;
+            if (currentModule < totalModules) {
+                document.getElementById('module' + currentModule).classList.add('active');
+                updateProgress();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function prevModule() {
+            if (currentModule > 0) {
+                document.getElementById('module' + currentModule).classList.remove('active');
+                currentModule--;
+                document.getElementById('module' + currentModule).classList.add('active');
+                updateProgress();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // Future Pull Analyzer
+        function analyzeFuturePull() {
+            const role = document.getElementById('futureRole').value.trim();
+            const values = document.getElementById('futureValues').value.trim();
+            const day = document.getElementById('futureDay').value.trim();
+
+            if (!role || !values || !day) {
+                alert('Please complete all three fields to analyze your Future Pull');
+                return;
+            }
+
+            responses.futurePull = { role, values, day };
+
+            const result = document.getElementById('futurePullResult');
+            result.style.display = 'block';
+
+            // Calculate "pull strength" based on specificity
+            const specificity = (role.length > 20 ? 1 : 0) + (values.length > 100 ? 1 : 0) + (day.length > 150 ? 1 : 0);
+            let strength, color, diagnosis;
+
+            if (specificity >= 3) {
+                strength = "STRONG";
+                color = "#48bb78";
+                diagnosis = "Your Future Self is high-definition. This creates powerful gravitational pull. When you're tempted to scroll TikTok instead of studying, you can literally see WHO you're betraying—that specific professional with those specific values living that specific life. This pull will consistently beat the push of old habits.";
+            } else if (specificity >= 2) {
+                strength = "MODERATE";
+                color = "#ed8936";
+                diagnosis = "Your Future Self is taking shape but needs more detail. The more vivid and specific you make this vision, the stronger its pull. Try adding sensory details: What does your workspace look like? What do you smell when you wake up? Who depends on you? Make it REAL.";
+            } else {
+                strength = "WEAK";
+                color = "#f56565";
+                diagnosis = "Your Future Self is still fuzzy. This is temporal myopia—you can't see far enough ahead to feel pulled by it. Right now, you're vulnerable to short-term temptations because there's no clear alternative future competing for your attention. Spend more time designing this vision. Make it concrete.";
+            }
+
+            result.innerHTML = '<div style="background: white; padding: 25px; border-radius: 12px; border: 3px solid ' + color + ';">' +
+                '<h3 style="color: ' + color + '; margin-bottom: 20px;">Future Pull Strength: ' + strength + '</h3>' +
+                '<div style="background: #f7fafc; padding: 20px; border-radius: 8px; margin: 15px 0;">' +
+                '<h4 style="margin-bottom: 15px;">Your Future Self Blueprint:</h4>' +
+                '<p><strong>Role:</strong> ' + role + '</p>' +
+                '<p style="margin-top: 15px;"><strong>Core Values:</strong></p>' +
+                '<p style="white-space: pre-wrap; margin-top: 8px;">' + values + '</p>' +
+                '<p style="margin-top: 15px;"><strong>Typical Day:</strong></p>' +
+                '<p style="white-space: pre-wrap; margin-top: 8px;">' + day + '</p>' +
+                '</div>' +
+                '<div style="background: #ebf8ff; padding: 20px; border-radius: 8px; margin-top: 20px; border-left: 4px solid ' + color + ';">' +
+                '<h4 style="margin-bottom: 15px;">Analysis:</h4>' +
+                '<p style="line-height: 1.8;">' + diagnosis + '</p>' +
+                '</div>' +
+                '<p style="margin-top: 20px; font-weight: bold; text-align: center;">Every decision now has a clear reference point: Does this pull me toward THAT person or push me away?</p>' +
+                '</div>';
+        }
+
+        // Habit Management
+        function addHabit(mode) {
+            const habitInput = document.getElementById('newHabit');
+            const habitText = habitInput.value.trim();
+
+            if (!habitText) {
+                alert('Please enter a habit first');
+                return;
+            }
+
+            habits[mode].push(habitText);
+            habitInput.value = '';
+
+            renderHabits();
+        }
+
+        function renderHabits() {
+            const list = document.getElementById('habitList');
+            let html = '';
+
+            if (habits.automatic.length > 0) {
+                html += '<h4 style="color: #38a169; margin: 20px 0 15px 0;">✓ Automatic Mode (Myelinated - Sapolsky Defense Active)</h4>';
+                habits.automatic.forEach((habit, i) => {
+                    html += '<div class="habit-card automatic" style="margin: 10px 0;">' +
+                        '<p style="font-weight: 600;">' + habit + '</p>' +
+                        '<p style="font-size: 0.85em; margin-top: 8px; color: #38a169;">This habit is in your Basal Ganglia. It survives stress.</p>' +
+                        '</div>';
+                });
+            }
+
+            if (habits.manual.length > 0) {
+                html += '<h4 style="color: #d97706; margin: 20px 0 15px 0;">⚠ Manual Mode (Still Requires PFC Effort)</h4>';
+                habits.manual.forEach((habit, i) => {
+                    html += '<div class="habit-card manual" style="margin: 10px 0;">' +
+                        '<p style="font-weight: 600;">' + habit + '</p>' +
+                        '<p style="font-size: 0.85em; margin-top: 8px; color: #d97706;">This habit is vulnerable. It fails when your PFC crashes. Needs more reps.</p>' +
+                        '</div>';
+                });
+            }
+
+            list.innerHTML = html;
+
+            if (habits.automatic.length > 0 || habits.manual.length > 0) {
+                const analysis = document.getElementById('habitAnalysis');
+                analysis.style.display = 'block';
+                
+                const ratio = habits.automatic.length / (habits.automatic.length + habits.manual.length);
+                let verdict, color;
+
+                if (ratio >= 0.7) {
+                    verdict = "STRONG Sapolsky Defense";
+                    color = "#48bb78";
+                } else if (ratio >= 0.4) {
+                    verdict = "MODERATE Sapolsky Defense";
+                    color = "#ed8936";
+                } else {
+                    verdict = "WEAK Sapolsky Defense";
+                    color = "#f56565";
+                }
+
+                analysis.innerHTML = '<div style="background: white; padding: 20px; border-radius: 8px; border: 3px solid ' + color + ';">' +
+                    '<h4 style="color: ' + color + '; margin-bottom: 15px;">Your Habit Profile: ' + verdict + '</h4>' +
+                    '<p><strong>Automatic Habits:</strong> ' + habits.automatic.length + ' (Safe from PFC collapse)</p>' +
+                    '<p><strong>Manual Habits:</strong> ' + habits.manual.length + ' (Vulnerable under stress)</p>' +
+                    '<p style="margin-top: 20px; font-style: italic;">Focus: Take one Manual Mode habit and run it through the 4-Phase Installation Protocol to move it to Automatic.</p>' +
+                    '</div>';
+            }
+        }
+
+        // ATCF Calculator
+        function calculateATCF() {
+            // Update slider values
+            document.getElementById('pastValue').textContent = document.getElementById('pastSlider').value;
+            document.getElementById('presentValue').textContent = document.getElementById('presentSlider').value;
+            document.getElementById('futureValue').textContent = document.getElementById('futureSlider').value;
+            document.getElementById('freedomValue').textContent = document.getElementById('freedomSlider').value;
+
+            const past = parseInt(document.getElementById('pastSlider').value);
+            const present = parseInt(document.getElementById('presentSlider').value);
+            const future = parseInt(document.getElementById('futureSlider').value);
+            const freedom = parseInt(document.getElementById('freedomSlider').value);
+
+            const atcf = ((past + present + future + freedom) / 400 * 100).toFixed(1);
+
+            responses.atcf = { past, present, future, freedom, score: atcf };
+
+            const display = document.getElementById('atcfScore');
+            display.style.display = 'block';
+
+            let interpretation, color, recommendation;
+
+            if (atcf >= 75) {
+                interpretation = "HIGH-INTEGRITY ATCF";
+                color = "#48bb78";
+                recommendation = "Your Past, Present, Future, and Freedom are well-aligned. You are a low-entropy system. You are not fighting yourself. This is what Aristotle called a 'virtuous life'—a coherent timeline where your identity is stable across time. Maintain this by continuing to audit your habits and ensure they serve your Telos.";
+            } else if (atcf >= 50) {
+                interpretation = "MODERATE-INTEGRITY ATCF";
+                color = "#ed8936";
+                recommendation = "You have some alignment across time, but there are areas of instability. Look at your lowest vector—that's where entropy is entering your system. Focus your habit-building energy there. If it's Past (low), work on retrocausal editing. If it's Present (low), focus on impulse regulation habits. If it's Future (low), sharpen your Telos vision. If it's Freedom (low), audit which code you're running without questioning.";
+            } else {
+                interpretation = "LOW-INTEGRITY ATCF";
+                color = "#f56565";
+                recommendation = "Your identity is fragmented across time. You are likely experiencing high agential entropy—fighting yourself, feeling pulled in multiple directions, unable to maintain consistent values under stress. This is the hardest state, but also the most common during adolescence (Crisis of Concurrency). The solution is to start small: Pick ONE vector to improve. Pick ONE habit to install. Build from there. You cannot fix everything at once—that's trying to control uncontrollable variables (violates Stoic Dichotomy).";
+            }
+
+            display.innerHTML = '<div class="atcf-score" style="background: linear-gradient(135deg, ' + color + ', ' + color + 'dd);">' +
+                '<h3 style="margin-bottom: 15px;">Your ATCF Score</h3>' +
+                '<div class="score-value">' + atcf + '%</div>' +
+                '<p style="font-size: 1.2em; font-weight: bold; margin-top: 10px;">' + interpretation + '</p>' +
+                '</div>' +
+                '<div style="background: white; padding: 25px; border-radius: 12px; margin-top: 20px; border: 3px solid ' + color + ';">' +
+                '<h4 style="margin-bottom: 15px;">Vector Breakdown:</h4>' +
+                '<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 20px 0;">' +
+                '<div style="padding: 15px; background: #ebf8ff; border-radius: 8px;"><strong>Past:</strong> ' + past + '/100</div>' +
+                '<div style="padding: 15px; background: #c6f6d5; border-radius: 8px;"><strong>Present:</strong> ' + present + '/100</div>' +
+                '<div style="padding: 15px; background: #fed7aa; border-radius: 8px;"><strong>Future:</strong> ' + future + '/100</div>' +
+                '<div style="padding: 15px; background: #e9d8fd; border-radius: 8px;"><strong>Freedom:</strong> ' + freedom + '/100</div>' +
+                '</div>' +
+                '<h4 style="margin: 20px 0 15px 0;">Interpretation:</h4>' +
+                '<p style="line-height: 1.8;">' + recommendation + '</p>' +
+                '</div>';
+        }
+
+        // Trough Position Analyzer
+        function analyzeTroughPosition() {
+            const habit = document.getElementById('targetHabit').value.trim();
+            const position = document.getElementById('troughPosition').value;
+            const feeling = document.getElementById('troughFeeling').value.trim();
+
+            if (!habit || !position || !feeling) {
+                alert('Please complete all three fields');
+                return;
+            }
+
+            responses.troughPosition = { habit, position, feeling };
+
+            const result = document.getElementById('troughResult');
+            result.style.display = 'block';
+
+            const stages = {
+                '1': {
+                    name: 'Early Trough - Maximum Entropy',
+                    color: '#f56565',
+                    message: 'You are in the deepest part of the trough. This is when it feels MOST fake and forced. This is also where most people quit. The discomfort you feel is not a sign of failure—it is the heat of construction. Your brain is literally pruning old connections and forming new ones. Expected duration at this stage: 1-3 weeks if you maintain consistency. The only way out is through. Keep the reps coming.',
+                    action: 'Lean heavily on Exo-Constructors (external tools). Do NOT rely on willpower alone. Set up environmental triggers, accountability partners, and reminders. Track every single rep. Celebrate small wins (5 reps, 10 reps, 25 reps).'
+                },
+                '2': {
+                    name: 'Mid-Trough - Peak Resistance',
+                    color: '#ed8936',
+                    message: 'You are past the initial shock but the resistance is still very high. This is the "valley of death" for habit formation. You know what you\'re supposed to do, but it still requires significant conscious effort. The temptation to quit is strong because you\'re not seeing dramatic results yet. Stay. Expected duration: 2-4 weeks. You are building myelin. The circuit is forming but not yet insulated.',
+                    action: 'Focus on consistency over perfection. Missing one day is not failure—missing two consecutive days starts the erosion. If you miss a day, get back immediately. Review your WHY regularly. Why does this habit serve your Future Self? Keep that Telos visible.'
+                },
+                '3': {
+                    name: 'Exiting Trough - Glimpses of Automaticity',
+                    color: '#fbbf24',
+                    message: 'You are in the upslope. The behavior is starting to feel more natural. You still fail occasionally, especially under stress, but you notice it feels WRONG when you don\'t do it. This is the circuit beginning to stabilize. Expected duration: 1-3 weeks until full myelination. The danger now is premature celebration—assuming you\'re done when you\'re actually at 70%.',
+                    action: 'Do NOT stop the reps yet. This is where you lock it in. Push for 100 total reps. Run the Stress Test deliberately: put yourself in a mildly stressful scenario and see if the habit still executes. If yes, you\'re ready for Phase 4.'
+                },
+                '4': {
+                    name: 'Near-Automatic - Final Myelination',
+                    color: '#a3e635',
+                    message: 'The behavior is mostly automatic now. It fails only under extreme stress or when you\'re severely depleted. The circuit is well-insulated but not yet Sapolsky-proof. You\'re at about 85-90% myelination. Expected duration: 1-2 weeks to reach full trunk-layer stability.',
+                    action: 'Run deliberate Stress Tests. Wait for a genuinely bad day—tired, hungry, stressed—and see if the behavior still fires. If it does, you\'ve achieved Hexis. If not, you need maybe 10-20 more reps under pressure.'
+                },
+                '5': {
+                    name: 'Fully Myelinated - Trunk Layer',
+                    color: '#48bb78',
+                    message: 'Congratulations. This behavior is now part of your Automatic Mode. It resides in the Basal Ganglia, not the PFC. It survives the Sapolsky Limit. Even when you\'re exhausted, angry, or overwhelmed, this habit still executes. This is what Aristotle called Hexis. This is structural virtue.',
+                    action: 'Maintain through use. The circuit will stay strong as long as you use it regularly. Now pick your next habit and run the protocol again. Build your virtue stack one behavior at a time.'
+                }
+            };
+
+            const stage = stages[position];
+
+            result.innerHTML = '<div style="background: white; padding: 25px; border-radius: 12px; border: 3px solid ' + stage.color + ';">' +
+                '<h3 style="color: ' + stage.color + '; margin-bottom: 20px;">Your Trough Position: ' + stage.name + '</h3>' +
+                '<div style="background: #f7fafc; padding: 20px; border-radius: 8px; margin: 15px 0;">' +
+                '<p><strong>Target Habit:</strong> ' + habit + '</p>' +
+                '<p style="margin-top: 15px;"><strong>How It Feels:</strong></p>' +
+                '<p style="white-space: pre-wrap; margin-top: 8px;">' + feeling + '</p>' +
+                '</div>' +
+                '<div style="background: #ebf8ff; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid ' + stage.color + ';">' +
+                '<h4 style="margin-bottom: 15px;">What This Means:</h4>' +
+                '<p style="line-height: 1.8;">' + stage.message + '</p>' +
+                '</div>' +
+                '<div style="background: #c6f6d5; padding: 20px; border-radius: 8px; margin-top: 20px;">' +
+                '<h4 style="margin-bottom: 15px;">Next Steps:</h4>' +
+                '<p style="line-height: 1.8;">' + stage.action + '</p>' +
+                '</div>' +
+                '</div>';
+        }
+
+        // Concurrency Analyzer
+        function analyzeConcurrency() {
+            const c1 = document.getElementById('challenge1').checked;
+            const c2 = document.getElementById('challenge2').checked;
+            const c3 = document.getElementById('challenge3').checked;
+            const c4 = document.getElementById('challenge4').checked;
+
+            const count = [c1, c2, c3, c4].filter(Boolean).length;
+
+            if (count === 0) {
+                alert('Please select at least one challenge you are experiencing');
+                return;
+            }
+
+            responses.concurrency = { somatic: c1, dns: c2, latency: c3, morphic: c4, count };
+
+            const result = document.getElementById('concurrencyResult');
+            result.style.display = 'block';
+
+            let color, severity, message;
+
+            if (count >= 3) {
+                color = "#f56565";
+                severity = "HIGH CONCURRENCY LOAD";
+                message = "You are managing 3-4 simultaneous construction projects while your operating system undergoes a canonical transformation. This is the HARDEST configuration. You are doing heavy lifting with limited fuel and unfinished tools. This is not a character flaw—this is a MATHEMATICAL reality. Your difficulty building habits is not moral failure; it is a resource allocation problem under extreme constraint.";
+            } else if (count === 2) {
+                color = "#ed8936";
+                severity = "MODERATE CONCURRENCY LOAD";
+                message = "You are managing 2 major concurrent challenges while trying to install new virtues. This is difficult but manageable with the right approach: radical self-compassion, heavy use of Exo-Constructors (external tools), and realistic expectations. You cannot hold yourself to the same standard as a fully mature adult with stable hardware and software. Adjust your expectations accordingly.";
+            } else {
+                color = "#fbbf24";
+                severity = "LOW CONCURRENCY LOAD";
+                message = "You are experiencing 1 challenge, which is normal during this developmental phase. This is manageable. Focus on understanding WHICH challenge you're facing (Somatic, DNS, Latency, or Morphic Debt) and compensate strategically. If it's Latency (impulsivity), use the 3-second gap technique. If it's Morphic Debt (masking), identify where you can drop the mask safely.";
+            }
+
+            let details = '';
+            if (c1) details += '<li><strong>Somatic Interrupt:</strong> Your body is changing rapidly. This burns energy that would otherwise go to your PFC. Compensate by ensuring basic needs (sleep, food, exercise) are met BEFORE attempting complex habit installation.</li>';
+            if (c2) details += '<li><strong>DNS Switching:</strong> Social rejection feels like physical danger. Compensate by finding at least one "secure base" relationship where you can be authentic without performance anxiety. This reduces overall system load.</li>';
+            if (c3) details += '<li><strong>Rationality Gap:</strong> Your "go" signal travels faster than your "stop" signal. Compensate by inserting forced delays (3-second gap, counting to 10) and never making major decisions when emotionally activated.</li>';
+            if (c4) details += '<li><strong>Thermodynamic Drag:</strong> Masking burns massive energy. Compensate by identifying contexts where you can drop the mask (trusted friends, private journaling, creative outlets) to recover system resources.</li>';
+
+            result.innerHTML = '<div style="background: white; padding: 25px; border-radius: 12px; border: 3px solid ' + color + ';">' +
+                '<h3 style="color: ' + color + '; margin-bottom: 20px;">Concurrency Load: ' + severity + '</h3>' +
+                '<p style="margin-bottom: 20px; font-size: 1.1em; line-height: 1.8;">' + message + '</p>' +
+                '<div style="background: #f7fafc; padding: 20px; border-radius: 8px; margin: 20px 0;">' +
+                '<h4 style="margin-bottom: 15px;">Your Active Challenges:</h4>' +
+                '<ul style="line-height: 2.2;">' + details + '</ul>' +
+                '</div>' +
+                '<div style="background: #c6f6d5; padding: 20px; border-radius: 8px; margin-top: 20px; border: 3px solid #48bb78;">' +
+                '<h4 style="color: #38a169; margin-bottom: 15px;">✓ The Compassion Mandate</h4>' +
+                '<p style="line-height: 1.8; font-weight: bold;">You are NOT just "behaving badly." You are managing a high-energy construction site with limited tools and fuel. Approach yourself with radical self-compassion. The goal is still Aristotle\'s Hexis, but we build it WITH compassion, not through self-flagellation.</p>' +
+                '</div>' +
+                '</div>';
+        }
+
+        // Protocol Finalizer
+        function finalizeProtocol() {
+            const goal = document.getElementById('habitGoal').value.trim();
+            const why = document.getElementById('whyHabit').value.trim();
+            const exo = document.getElementById('exoConstructors').value.trim();
+            const tracking = document.getElementById('repTracking').value.trim();
+            const stress = document.getElementById('stressTest').value.trim();
+
+            if (!goal || !why || !exo || !tracking || !stress) {
+                alert('Please complete all five fields');
+                return;
+            }
+
+            responses.habitProtocol = { goal, why, exo, tracking, stress };
+
+            const result = document.getElementById('protocolResult');
+            result.style.display = 'block';
+
+            result.innerHTML = '<div style="background: white; padding: 30px; border-radius: 12px; border: 3px solid #48bb78;">' +
+                '<h3 style="color: #48bb78; margin-bottom: 25px; text-align: center;">Your Habit Installation Protocol</h3>' +
+                '<div class="protocol-phase" style="border-left-color: #4299e1;">' +
+                '<h4><span class="phase-number" style="background: #4299e1;">1</span>Phase 1: The Design</h4>' +
+                '<p style="margin-top: 15px;"><strong>Target Habit:</strong></p>' +
+                '<p style="white-space: pre-wrap; margin-top: 8px;">' + goal + '</p>' +
+                '<p style="margin-top: 15px;"><strong>Why This Matters (Telos Connection):</strong></p>' +
+                '<p style="white-space: pre-wrap; margin-top: 8px;">' + why + '</p>' +
+                '</div>' +
+                '<div class="protocol-phase" style="border-left-color: #ed8936;">' +
+                '<h4><span class="phase-number" style="background: #ed8936;">2</span>Phase 2: Manual Override</h4>' +
+                '<p style="margin-top: 15px;"><strong>Exo-Constructors (Tools):</strong></p>' +
+                '<p style="white-space: pre-wrap; margin-top: 8px;">' + exo + '</p>' +
+                '<p style="margin-top: 15px; font-style: italic;">Remember: This will feel fake for 2-4 weeks. That\'s the Entropic Trough. It\'s construction heat, not failure.</p>' +
+                '</div>' +
+                '<div class="protocol-phase" style="border-left-color: #805ad5;">' +
+                '<h4><span class="phase-number" style="background: #805ad5;">3</span>Phase 3: Myelination</h4>' +
+                '<p style="margin-top: 15px;"><strong>Rep Tracking System:</strong></p>' +
+                '<p style="white-space: pre-wrap; margin-top: 8px;">' + tracking + '</p>' +
+                '<p style="margin-top: 15px; font-weight: bold;">Target: 100 reps. Don\'t worry about feeling sincere. Just execute the code. You are wrapping the axon in myelin.</p>' +
+                '</div>' +
+                '<div class="protocol-phase" style="border-left-color: #f56565;">' +
+                '<h4><span class="phase-number" style="background: #f56565;">4</span>Phase 4: Stress Test</h4>' +
+                '<p style="margin-top: 15px;"><strong>Sapolsky Limit Test:</strong></p>' +
+                '<p style="white-space: pre-wrap; margin-top: 8px;">' + stress + '</p>' +
+                '<p style="margin-top: 15px; font-weight: bold;">If you execute this habit even during the stress test, you have achieved Hexis. It\'s now in your Trunk Layer. Safe from entropy.</p>' +
+                '</div>' +
+                '<div style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 25px; border-radius: 12px; margin-top: 30px; text-align: center;">' +
+                '<p style="font-size: 1.3em; font-weight: bold; margin-bottom: 15px;">You Have the Blueprint</p>' +
+                '<p style="font-size: 1.1em;">Start today. Track your first rep. You are engineering virtue.</p>' +
+                '</div>' +
+                '</div>';
+        }
+
+        // Download responses
+        function downloadResponses() {
+            const checkpoints = [
+                'checkpoint0', 'checkpoint1', 'checkpoint2', 
+                'checkpoint3', 'checkpoint4', 'checkpoint5', 'checkpointFinal'
+            ];
+            
+            const labels = [
+                'Introduction: Reframing Angst as Construction Heat',
+                'Module 1: Future Horizon Assessment',
+                'Module 2: Habit Mode Analysis',
+                'Module 3: Entropic Trough Reframe',
+                'Module 4: ATCF Weakest Vector',
+                'Module 5: Concurrency Reflection',
+                'Final Study Questions'
+            ];
+            
+            let content = 'CLASS 14: VIRTUE AND HABIT - ENGINEERING CHARACTER\n';
+            content += '='.repeat(70) + '\n\n';
+            
+            checkpoints.forEach((id, i) => {
+                const textarea = document.getElementById(id);
+                if (textarea && textarea.value.trim()) {
+                    content += labels[i] + '\n';
+                    content += '-'.repeat(70) + '\n';
+                    content += textarea.value.trim() + '\n\n';
+                }
+            });
+
+            // Add Future Pull
+            if (responses.futurePull) {
+                content += 'FUTURE PULL DESIGN\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Future Role: ' + responses.futurePull.role + '\n\n';
+                content += 'Core Values:\n' + responses.futurePull.values + '\n\n';
+                content += 'Typical Day:\n' + responses.futurePull.day + '\n\n';
+            }
+
+            // Add Habits
+            if (habits.automatic.length > 0 || habits.manual.length > 0) {
+                content += 'HABIT AUDIT\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Automatic Habits (Myelinated):\n';
+                habits.automatic.forEach(h => content += '  ✓ ' + h + '\n');
+                content += '\nManual Habits (Still Working On):\n';
+                habits.manual.forEach(h => content += '  ⚠ ' + h + '\n');
+                content += '\n';
+            }
+
+            // Add ATCF
+            if (responses.atcf) {
+                content += 'ATCF SCORE\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Overall Score: ' + responses.atcf.score + '%\n';
+                content += 'Past (Autobiographical Continuity): ' + responses.atcf.past + '/100\n';
+                content += 'Present (Impulse Regulation): ' + responses.atcf.present + '/100\n';
+                content += 'Future (Prospective Coherence): ' + responses.atcf.future + '/100\n';
+                content += 'Freedom (Meta-Constructor Capacity): ' + responses.atcf.freedom + '/100\n\n';
+            }
+
+            // Add Trough Position
+            if (responses.troughPosition) {
+                content += 'ENTROPIC TROUGH POSITION\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Target Habit: ' + responses.troughPosition.habit + '\n';
+                content += 'Current Stage: ' + responses.troughPosition.position + '\n';
+                content += 'How It Feels:\n' + responses.troughPosition.feeling + '\n\n';
+            }
+
+            // Add Concurrency
+            if (responses.concurrency) {
+                content += 'CONCURRENCY CHALLENGES\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Total Active Challenges: ' + responses.concurrency.count + '/4\n';
+                if (responses.concurrency.somatic) content += '  ✓ Somatic Interrupt (Hardware Upgrade)\n';
+                if (responses.concurrency.dns) content += '  ✓ DNS Switching (Software Migration)\n';
+                if (responses.concurrency.latency) content += '  ✓ Rationality Gap (Latency Mismatch)\n';
+                if (responses.concurrency.morphic) content += '  ✓ Thermodynamic Drag (Morphic Debt)\n';
+                content += '\n';
+            }
+
+            // Add Habit Protocol
+            if (responses.habitProtocol) {
+                content += 'HABIT INSTALLATION PROTOCOL\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'PHASE 1 - THE DESIGN\n';
+                content += 'Target Habit: ' + responses.habitProtocol.goal + '\n';
+                content += 'Why (Telos Connection): ' + responses.habitProtocol.why + '\n\n';
+                content += 'PHASE 2 - MANUAL OVERRIDE\n';
+                content += 'Exo-Constructors: ' + responses.habitProtocol.exo + '\n\n';
+                content += 'PHASE 3 - MYELINATION\n';
+                content += 'Rep Tracking: ' + responses.habitProtocol.tracking + '\n\n';
+                content += 'PHASE 4 - STRESS TEST\n';
+                content += 'Test Scenario: ' + responses.habitProtocol.stress + '\n\n';
+            }
+            
+            content += '\nCompleted: ' + new Date().toLocaleString();
+            content += '\n\nCLASS 14 COMPLETE: Virtue as Engineering mastered.';
+            content += '\nYou are now equipped to build your character through myelination.';
+            
+            const blob = new Blob([content], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'class_14_virtue_engineering_plan.txt';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // Initialize
+        window.addEventListener('load', function() {
+            updateProgress();
+            renderHabits();
+            
+            // Update ATCF sliders
+            ['past', 'present', 'future', 'freedom'].forEach(vec => {
+                document.getElementById(vec + 'Slider').addEventListener('input', function() {
+                    document.getElementById(vec + 'Value').textContent = this.value;
+                });
+            });
+            
+            document.querySelector('h1').focus();
+        });
+    </script>
+</body>
+</html>
